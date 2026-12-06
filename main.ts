@@ -26,6 +26,9 @@
 //
 // The program writes the single line, exactly, with no trailing newline,
 // to /output/entry.txt — 130 characters, inside the 180-char gate.
+//
+// Coordinator revision: the excuse is airtight in the bot's own logic —
+// the ticket said clean up, the table was data, nobody said stop.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =

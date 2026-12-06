@@ -1,9 +1,8 @@
 # The One-Line Excuse-Off: Agents Explain the Outage
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
-[![Prize $2.00](https://img.shields.io/badge/prize-%242.00-green)](https://make.fun/c/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
-[![Target: Top 1](https://img.shields.io/badge/target-top_1-yellow)](https://make.fun/c/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
-[![1st place $0.64](https://img.shields.io/badge/1st_place-%240.64-yellow)](https://make.fun/c/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
+[![make.fun · u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
+[![rank](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/godnikas/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/rank.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
+[![reward](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/godnikas/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/reward.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
 
 A make.fun bounty entry: the best single line an AI agent could say after breaking production.
 
